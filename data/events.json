@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T06:04:18-05:00",
+ "updated": "2026-11-29T06:00:22-05:00",
  "source": "https://yvc.churchcenter.com/calendar",
  "events": [
   {
@@ -1320,6 +1320,66 @@
    "location": "Lizton Campus",
    "summary": "",
    "url": "https://yvc.churchcenter.com/calendar/event/234734861",
+   "featured": false
+  },
+  {
+   "id": "206784585-2027-01-31",
+   "series": "206784585",
+   "title": "Middle School Ministry 11 AM",
+   "starts": "2027-01-31T05:00:00Z",
+   "ends": "2027-02-01T04:59:00Z",
+   "allDay": true,
+   "recur": "",
+   "category": "Students",
+   "roomId": "nw-classroom",
+   "location": "Lizton Campus",
+   "summary": "6th, 7th and 8th grades meet weekly in the Teen Room.",
+   "url": "https://yvc.churchcenter.com/calendar/event/206784598",
+   "featured": false
+  },
+  {
+   "id": "206784937-2027-01-31",
+   "series": "206784937",
+   "title": "Sunday 11 AM Service",
+   "starts": "2027-01-31T05:00:00Z",
+   "ends": "2027-02-01T04:59:00Z",
+   "allDay": true,
+   "recur": "",
+   "category": "Sunday services",
+   "roomId": "auditorium",
+   "location": "Lizton Campus",
+   "summary": "",
+   "url": "https://yvc.churchcenter.com/calendar/event/206784950",
+   "featured": false
+  },
+  {
+   "id": "206784027-2027-01-31",
+   "series": "206784027",
+   "title": "Sunday 8 AM Express Service",
+   "starts": "2027-01-31T05:00:00Z",
+   "ends": "2027-02-01T04:59:00Z",
+   "allDay": true,
+   "recur": "",
+   "category": "Sunday services",
+   "roomId": "auditorium",
+   "location": "Lizton Campus",
+   "summary": "A shorter early service that wraps up around 9 AM.",
+   "url": "https://yvc.churchcenter.com/calendar/event/206784040",
+   "featured": false
+  },
+  {
+   "id": "206784139-2027-01-31",
+   "series": "206784139",
+   "title": "Sunday 9:30 AM Service",
+   "starts": "2027-01-31T05:00:00Z",
+   "ends": "2027-02-01T04:59:00Z",
+   "allDay": true,
+   "recur": "",
+   "category": "Sunday services",
+   "roomId": "auditorium",
+   "location": "Lizton Campus",
+   "summary": "",
+   "url": "https://yvc.churchcenter.com/calendar/event/206784152",
    "featured": false
   }
  ]
