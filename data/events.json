@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:27:40-05:00",
+ "updated": "2026-12-01T15:18:41-05:00",
  "source": "https://yvc.churchcenter.com/calendar",
  "events": [
   {
@@ -1113,6 +1113,21 @@
    "featured": false
   },
   {
+   "id": "244344877-2027-01-24",
+   "series": "244344877",
+   "title": "Small Group Leadership Training",
+   "starts": "2027-01-24T05:00:00Z",
+   "ends": "2027-01-25T04:59:00Z",
+   "allDay": true,
+   "recur": "",
+   "category": "Groups",
+   "roomId": null,
+   "location": "Lizton Campus",
+   "summary": "",
+   "url": "https://yvc.churchcenter.com/calendar/event/244344877",
+   "featured": true
+  },
+  {
    "id": "206784937-2027-01-24",
    "series": "206784937",
    "title": "Sunday 11 AM Service",
@@ -1246,6 +1261,21 @@
    "summary": "",
    "url": "https://yvc.churchcenter.com/calendar/event/234734860",
    "featured": false
+  },
+  {
+   "id": "244344877-2027-01-28",
+   "series": "244344877",
+   "title": "Small Group Leadership Training",
+   "starts": "2027-01-28T05:00:00Z",
+   "ends": "2027-01-29T04:59:00Z",
+   "allDay": true,
+   "recur": "",
+   "category": "Groups",
+   "roomId": null,
+   "location": "Lizton Campus",
+   "summary": "",
+   "url": "https://yvc.churchcenter.com/calendar/event/244344963",
+   "featured": true
   },
   {
    "id": "234734847-2027-01-29",
