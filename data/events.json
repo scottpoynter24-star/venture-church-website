@@ -1,37 +1,7 @@
 {
- "updated": "2026-12-02T07:20:29-05:00",
+ "updated": "2026-12-03T07:32:50-05:00",
  "source": "https://yvc.churchcenter.com/calendar",
  "events": [
-  {
-   "id": "171156392-2026-12-02",
-   "series": "171156392",
-   "title": "First Wednesday Service 7pm",
-   "starts": "2026-12-02T05:00:00Z",
-   "ends": "2026-12-03T04:59:00Z",
-   "allDay": true,
-   "recur": "First Wednesday of every month",
-   "category": "Prayer",
-   "roomId": "auditorium",
-   "location": "Lizton Campus",
-   "summary": "Pitch-in dinner at 6 PM and service at 7 PM. Get ready for the month ahead.",
-   "url": "https://yvc.churchcenter.com/calendar/event/173241733",
-   "featured": true
-  },
-  {
-   "id": "170652971-2026-12-02",
-   "series": "170652971",
-   "title": "High School Ministry",
-   "starts": "2026-12-02T05:00:00Z",
-   "ends": "2026-12-03T04:59:00Z",
-   "allDay": true,
-   "recur": "Every Wednesday",
-   "category": "Students",
-   "roomId": "nw-classroom",
-   "location": "Lizton Campus",
-   "summary": "High school students meet every Wednesday night.",
-   "url": "https://yvc.churchcenter.com/calendar/event/173241731",
-   "featured": false
-  },
   {
    "id": "206784273-2026-12-06",
    "series": "206784273",
