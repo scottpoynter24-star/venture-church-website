@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-08T01:06:39-05:00",
+ "updated": "2026-12-08T22:45:43-05:00",
  "source": "https://yvc.churchcenter.com/calendar",
  "events": [
-  {
-   "id": "209681887-2026-12-08",
-   "series": "209681887",
-   "title": "Restore",
-   "starts": "2026-12-08T05:00:00Z",
-   "ends": "2026-12-09T04:59:00Z",
-   "allDay": true,
-   "recur": "Every Tuesday",
-   "category": "Groups",
-   "roomId": "west-hall",
-   "location": "Lizton Campus",
-   "summary": "",
-   "url": "https://yvc.churchcenter.com/calendar/event/209681892",
-   "featured": false
-  },
   {
    "id": "170652971-2026-12-09",
    "series": "170652971",
