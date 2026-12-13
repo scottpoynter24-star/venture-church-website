@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:00:42-05:00",
+ "updated": "2026-12-13T02:35:15-05:00",
  "source": "https://yvc.churchcenter.com/calendar",
  "events": [
   {
@@ -1350,6 +1350,81 @@
    "location": "Lizton Campus",
    "summary": "",
    "url": "https://yvc.churchcenter.com/calendar/event/180287649",
+   "featured": false
+  },
+  {
+   "id": "209679641-2027-02-14",
+   "series": "209679641",
+   "title": "Growth Track Session 2",
+   "starts": "2027-02-14T05:00:00Z",
+   "ends": "2027-02-15T04:59:00Z",
+   "allDay": true,
+   "recur": "",
+   "category": "Growth Track",
+   "roomId": "growth-track-room",
+   "location": "Lizton Campus",
+   "summary": "Discover Your Design: your personality, your gifts and how you can make a difference.",
+   "url": "https://yvc.churchcenter.com/calendar/event/209679644",
+   "featured": false
+  },
+  {
+   "id": "206784585-2027-02-14",
+   "series": "206784585",
+   "title": "Middle School Ministry 11 AM",
+   "starts": "2027-02-14T05:00:00Z",
+   "ends": "2027-02-15T04:59:00Z",
+   "allDay": true,
+   "recur": "",
+   "category": "Students",
+   "roomId": "nw-classroom",
+   "location": "Lizton Campus",
+   "summary": "6th, 7th and 8th grades meet weekly in the Teen Room.",
+   "url": "https://yvc.churchcenter.com/calendar/event/206784600",
+   "featured": false
+  },
+  {
+   "id": "206784937-2027-02-14",
+   "series": "206784937",
+   "title": "Sunday 11 AM Service",
+   "starts": "2027-02-14T05:00:00Z",
+   "ends": "2027-02-15T04:59:00Z",
+   "allDay": true,
+   "recur": "",
+   "category": "Sunday services",
+   "roomId": "auditorium",
+   "location": "Lizton Campus",
+   "summary": "",
+   "url": "https://yvc.churchcenter.com/calendar/event/206784952",
+   "featured": false
+  },
+  {
+   "id": "206784027-2027-02-14",
+   "series": "206784027",
+   "title": "Sunday 8 AM Express Service",
+   "starts": "2027-02-14T05:00:00Z",
+   "ends": "2027-02-15T04:59:00Z",
+   "allDay": true,
+   "recur": "",
+   "category": "Sunday services",
+   "roomId": "auditorium",
+   "location": "Lizton Campus",
+   "summary": "A shorter early service that wraps up around 9 AM.",
+   "url": "https://yvc.churchcenter.com/calendar/event/206784042",
+   "featured": false
+  },
+  {
+   "id": "206784139-2027-02-14",
+   "series": "206784139",
+   "title": "Sunday 9:30 AM Service",
+   "starts": "2027-02-14T05:00:00Z",
+   "ends": "2027-02-15T04:59:00Z",
+   "allDay": true,
+   "recur": "",
+   "category": "Sunday services",
+   "roomId": "auditorium",
+   "location": "Lizton Campus",
+   "summary": "",
+   "url": "https://yvc.churchcenter.com/calendar/event/206784154",
    "featured": false
   }
  ]
