@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-12T04:37:51-05:00",
+ "updated": "2026-12-12T21:00:42-05:00",
  "source": "https://yvc.churchcenter.com/calendar",
  "events": [
-  {
-   "id": "172027017-2026-12-12",
-   "series": "172027017",
-   "title": "Men's Breakfast",
-   "starts": "2026-12-12T05:00:00Z",
-   "ends": "2026-12-13T04:59:00Z",
-   "allDay": true,
-   "recur": "Second Saturday of every month",
-   "category": "Men",
-   "roomId": "lobby",
-   "location": "Lizton Campus",
-   "summary": "",
-   "url": "https://yvc.churchcenter.com/calendar/event/174133662",
-   "featured": false
-  },
   {
    "id": "209679641-2026-12-13",
    "series": "209679641",
