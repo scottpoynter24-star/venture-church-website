@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-16T03:36:36-05:00",
+ "updated": "2026-12-17T11:40:56-05:00",
  "source": "https://yvc.churchcenter.com/calendar",
  "events": [
-  {
-   "id": "170652971-2026-12-16",
-   "series": "170652971",
-   "title": "High School Ministry",
-   "starts": "2026-12-16T05:00:00Z",
-   "ends": "2026-12-17T04:59:00Z",
-   "allDay": true,
-   "recur": "Every Wednesday",
-   "category": "Students",
-   "roomId": "nw-classroom",
-   "location": "Lizton Campus",
-   "summary": "High school students meet every Wednesday night.",
-   "url": "https://yvc.churchcenter.com/calendar/event/174403226",
-   "featured": false
-  },
   {
    "id": "239723148-2026-12-17",
    "series": "239723148",
