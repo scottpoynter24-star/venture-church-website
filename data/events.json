@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-17T11:40:56-05:00",
+ "updated": "2026-12-18T11:15:26-05:00",
  "source": "https://yvc.churchcenter.com/calendar",
  "events": [
-  {
-   "id": "239723148-2026-12-17",
-   "series": "239723148",
-   "title": "Women's Cookie Exchange",
-   "starts": "2026-12-17T05:00:00Z",
-   "ends": "2026-12-18T04:59:00Z",
-   "allDay": true,
-   "recur": "",
-   "category": "Women",
-   "roomId": null,
-   "location": "Lizton Campus",
-   "summary": "",
-   "url": "https://yvc.churchcenter.com/calendar/event/239723148",
-   "featured": true
-  },
   {
    "id": "206784213-2026-12-20",
    "series": "206784213",
