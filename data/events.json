@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:38:31-05:00",
+ "updated": "2026-12-22T12:37:12-05:00",
  "source": "https://yvc.churchcenter.com/calendar",
  "events": [
   {
@@ -271,21 +271,6 @@
    "summary": "",
    "url": "https://yvc.churchcenter.com/calendar/event/209681896",
    "featured": false
-  },
-  {
-   "id": "171156392-2027-01-06",
-   "series": "171156392",
-   "title": "First Wednesday Service 7pm",
-   "starts": "2027-01-06T05:00:00Z",
-   "ends": "2027-01-07T04:59:00Z",
-   "allDay": true,
-   "recur": "First Wednesday of every month",
-   "category": "Prayer",
-   "roomId": "auditorium",
-   "location": "Lizton Campus",
-   "summary": "Pitch-in dinner at 6 PM and service at 7 PM. Get ready for the month ahead.",
-   "url": "https://yvc.churchcenter.com/calendar/event/175908833",
-   "featured": true
   },
   {
    "id": "170652971-2027-01-06",
@@ -854,7 +839,7 @@
    "roomId": null,
    "location": "Lizton Campus",
    "summary": "",
-   "url": "https://yvc.churchcenter.com/calendar/event/244344963",
+   "url": "https://yvc.churchcenter.com/calendar/event/246480172",
    "featured": true
   },
   {
@@ -1275,6 +1260,21 @@
    "location": "Lizton Campus",
    "summary": "",
    "url": "https://yvc.churchcenter.com/calendar/event/206784155",
+   "featured": false
+  },
+  {
+   "id": "209681887-2027-02-23",
+   "series": "209681887",
+   "title": "Restore",
+   "starts": "2027-02-23T05:00:00Z",
+   "ends": "2027-02-24T04:59:00Z",
+   "allDay": true,
+   "recur": "",
+   "category": "Groups",
+   "roomId": "west-hall",
+   "location": "Lizton Campus",
+   "summary": "",
+   "url": "https://yvc.churchcenter.com/calendar/event/209681903",
    "featured": false
   }
  ]
