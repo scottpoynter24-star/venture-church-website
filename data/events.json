@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-22T12:37:12-05:00",
+ "updated": "2026-12-23T12:17:39-05:00",
  "source": "https://yvc.churchcenter.com/calendar",
  "events": [
-  {
-   "id": "209681887-2026-12-22",
-   "series": "209681887",
-   "title": "Restore",
-   "starts": "2026-12-22T05:00:00Z",
-   "ends": "2026-12-23T04:59:00Z",
-   "allDay": true,
-   "recur": "Every Tuesday",
-   "category": "Groups",
-   "roomId": "west-hall",
-   "location": "Lizton Campus",
-   "summary": "",
-   "url": "https://yvc.churchcenter.com/calendar/event/209681894",
-   "featured": false
-  },
   {
    "id": "170652971-2026-12-23",
    "series": "170652971",
@@ -1275,6 +1260,21 @@
    "location": "Lizton Campus",
    "summary": "",
    "url": "https://yvc.churchcenter.com/calendar/event/209681903",
+   "featured": false
+  },
+  {
+   "id": "170652971-2027-02-24",
+   "series": "170652971",
+   "title": "High School Ministry",
+   "starts": "2027-02-24T05:00:00Z",
+   "ends": "2027-02-25T04:59:00Z",
+   "allDay": true,
+   "recur": "",
+   "category": "Students",
+   "roomId": "nw-classroom",
+   "location": "Lizton Campus",
+   "summary": "High school students meet every Wednesday night.",
+   "url": "https://yvc.churchcenter.com/calendar/event/181202073",
    "featured": false
   }
  ]
