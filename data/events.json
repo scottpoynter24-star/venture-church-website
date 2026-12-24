@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-24T12:16:31-05:00",
+ "updated": "2026-12-24T17:57:26-05:00",
  "source": "https://yvc.churchcenter.com/calendar",
  "events": [
-  {
-   "id": "234734297-2026-12-24",
-   "series": "234734297",
-   "title": "Christmas Eve Service",
-   "starts": "2026-12-24T05:00:00Z",
-   "ends": "2026-12-25T04:59:00Z",
-   "allDay": true,
-   "recur": "",
-   "category": "Holiday",
-   "roomId": "auditorium",
-   "location": "Lizton Campus",
-   "summary": "",
-   "url": "https://yvc.churchcenter.com/calendar/event/234734297",
-   "featured": true
-  },
   {
    "id": "234734453-2026-12-24",
    "series": "234734453",
@@ -34,21 +19,6 @@
   },
   {
    "id": "reg-4046772-2026-12-24",
-   "series": "reg-4046772",
-   "title": "Christmas Eve with Venture",
-   "starts": "2026-12-24T21:30:00Z",
-   "ends": "2026-12-24T22:30:00Z",
-   "allDay": false,
-   "recur": "",
-   "category": "Holiday",
-   "roomId": "auditorium",
-   "location": "Lizton Campus",
-   "summary": "",
-   "url": "https://yvc.churchcenter.com/registrations/events/4046772",
-   "featured": true
-  },
-  {
-   "id": "reg-4046772-2026-12-24-2",
    "series": "reg-4046772",
    "title": "Christmas Eve with Venture",
    "starts": "2026-12-24T23:00:00Z",
