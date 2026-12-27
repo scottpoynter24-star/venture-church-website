@@ -1,37 +1,7 @@
 {
- "updated": "2026-12-27T11:58:30-05:00",
+ "updated": "2026-12-27T17:18:24-05:00",
  "source": "https://yvc.churchcenter.com/calendar",
  "events": [
-  {
-   "id": "206784585-2026-12-27",
-   "series": "206784585",
-   "title": "Middle School Ministry 11 AM",
-   "starts": "2026-12-27T05:00:00Z",
-   "ends": "2026-12-28T04:59:00Z",
-   "allDay": true,
-   "recur": "Every Sunday",
-   "category": "Students",
-   "roomId": "nw-classroom",
-   "location": "Lizton Campus",
-   "summary": "6th, 7th and 8th grades meet weekly in the Teen Room.",
-   "url": "https://yvc.churchcenter.com/calendar/event/206784593",
-   "featured": false
-  },
-  {
-   "id": "206784937-2026-12-27",
-   "series": "206784937",
-   "title": "Sunday 11 AM Service",
-   "starts": "2026-12-27T05:00:00Z",
-   "ends": "2026-12-28T04:59:00Z",
-   "allDay": true,
-   "recur": "Every Sunday",
-   "category": "Sunday services",
-   "roomId": "auditorium",
-   "location": "Lizton Campus",
-   "summary": "",
-   "url": "https://yvc.churchcenter.com/calendar/event/206784945",
-   "featured": false
-  },
   {
    "id": "209681887-2026-12-29",
    "series": "209681887",
