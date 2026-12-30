@@ -1,22 +1,7 @@
 {
- "updated": "2026-12-29T13:01:51-05:00",
+ "updated": "2026-12-30T12:41:28-05:00",
  "source": "https://yvc.churchcenter.com/calendar",
  "events": [
-  {
-   "id": "209681887-2026-12-29",
-   "series": "209681887",
-   "title": "Restore",
-   "starts": "2026-12-29T05:00:00Z",
-   "ends": "2026-12-30T04:59:00Z",
-   "allDay": true,
-   "recur": "Every Tuesday",
-   "category": "Groups",
-   "roomId": "west-hall",
-   "location": "Lizton Campus",
-   "summary": "",
-   "url": "https://yvc.churchcenter.com/calendar/event/209681895",
-   "featured": false
-  },
   {
    "id": "170652971-2026-12-30",
    "series": "170652971",
@@ -1215,6 +1200,36 @@
    "location": "Lizton Campus",
    "summary": "",
    "url": "https://yvc.churchcenter.com/calendar/event/209681904",
+   "featured": false
+  },
+  {
+   "id": "171156392-2027-03-03",
+   "series": "171156392",
+   "title": "First Wednesday Service 7pm",
+   "starts": "2027-03-03T05:00:00Z",
+   "ends": "2027-03-04T04:59:00Z",
+   "allDay": true,
+   "recur": "",
+   "category": "Prayer",
+   "roomId": "auditorium",
+   "location": "Lizton Campus",
+   "summary": "Pitch-in dinner at 6 PM and service at 7 PM. Get ready for the month ahead.",
+   "url": "https://yvc.churchcenter.com/calendar/event/181871857",
+   "featured": true
+  },
+  {
+   "id": "170652971-2027-03-03",
+   "series": "170652971",
+   "title": "High School Ministry",
+   "starts": "2027-03-03T05:00:00Z",
+   "ends": "2027-03-04T04:59:00Z",
+   "allDay": true,
+   "recur": "",
+   "category": "Students",
+   "roomId": "nw-classroom",
+   "location": "Lizton Campus",
+   "summary": "High school students meet every Wednesday night.",
+   "url": "https://yvc.churchcenter.com/calendar/event/181871860",
    "featured": false
   }
  ]
